@@ -40,7 +40,7 @@ flowchart TD
 
 n8n retrieves session data from the GreyNoise API associated with my deployed sensors.
 
-These sessions represent activity observed by the sensors, including connections originating from internet hosts.
+These sessions represent activity observed by the sensors including connections originating from internet hosts.
 
 ### 2. Malicious Classification Filtering
 
